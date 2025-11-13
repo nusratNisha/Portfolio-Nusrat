@@ -1,0 +1,40 @@
+[
+  {
+    "company": "Kollect Sdn. Bhd.",
+    "position": "Technical Consultant",
+    "period": "2025 – Present",
+    "description": "Architecting and implementing AI-driven solutions for enterprise systems.",
+    "highlights": [
+      "Developed VoiceBot AI (KollectApps) for intelligent voice-based interactions",
+      "Engineered ETL automation for Pos Malaysia with enterprise-grade reliability",
+      "Built Invoice Processing system for MBSB Bank using AI and automation",
+      "Developed backend modules using Java, XML, MyBatis, and PostgreSQL",
+      "Improved ETL pipelines and AI-driven automation for enterprise systems"
+    ]
+  },
+  {
+    "company": "VastComp Group",
+    "position": "Full-Stack Developer",
+    "period": "2024 – 2025",
+    "description": "Designed and maintained scalable web systems for diverse client needs.",
+    "highlights": [
+      "Architected scalable web systems using Laravel and Vue.js",
+      "Developed frontend interfaces with Blade templating and JavaScript",
+      "Integrated RESTful APIs with optimized database queries",
+      "Managed MySQL databases and performance optimization",
+      "Collaborated with cross-functional teams for feature implementation"
+    ]
+  },
+  {
+    "company": "Aziatek Megah Group",
+    "position": "Software Engineer Intern",
+    "period": "2024",
+    "description": "Developed AI-powered systems integrating structured and unstructured data.",
+    "highlights": [
+      "Built Retrieval-Augmented Generation (RAG) system integrating unstructured and SQL data",
+      "Developed smart query routing engine for multi-turn, AI-powered interactions",
+      "Implemented semantic search and context-aware response generation",
+      "Worked with LangChain and various LLM integrations"
+    ]
+  }
+]

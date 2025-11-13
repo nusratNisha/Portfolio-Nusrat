@@ -1,0 +1,19 @@
+{
+  "title": "About Me",
+  "bio": "I am a Software Engineer who is passionate about crafting intelligent systems that solve real-world problems. With extensive experience in full-stack development, AI/ML integration, and enterprise systems, I specialize in building scalable, efficient solutions using modern technologies.",
+
+  
+  "highlights": [
+    "Expertise in AI, backend engineering, and RAG systems.",
+    "Contributed to major Malaysian government and housing projects, including KPKT, e-Profile, EJKT, and JKT Gateway",
+    "Skilled in designing scalable, maintainable, and high-performance software solutions.",
+    "Proud graduate of Software Engineering from Universiti Malaysia Pahang Al-Sultan Abdullah."
+
+  ],
+  "skills": {
+    "languages": ["Java", "PHP", "Python", "JavaScript", "Dart", "HTML", "CSS", "SQL"],
+    "frameworks": ["Laravel", "Node.js", "Vue.js", "Tailwind CSS", "REST APIs", "LangChain", "LangSmith"],
+    "tools": ["MyBatis", "Jira", "GitHub", "PostgreSQL", "MySQL", "Ollama", "ModelARK"],
+    "specialization": ["RAG Systems", "ETL Pipelines", "Backend Engineering", "AI Integration"]
+  }
+}

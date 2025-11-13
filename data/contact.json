@@ -1,0 +1,29 @@
+{
+  "title": "Let's Work Together",
+  "description": "I'm always interested in hearing about new projects and opportunities. Feel free to reach out!",
+  "email": "nusrat.nisha101@gmail.com",
+  "social": [
+    {
+      "name": "LinkedIn",
+      "url": "https://linkedin.com/in/nusrat-nisha-760b411b7",
+      "icon": "linkedin"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/nusratNisha",
+      "icon": "github"
+    }
+    ,
+    {
+      "name": "CodePen",
+      "url": "https://codepen.io/nusratnisha",
+      "icon": "codepen"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/nish_nus?igsh=bHRjMm8wOGVqNHJy",
+      "icon": "instagram"
+    }
+  ],
+  "cta": "Get In Touch"
+}

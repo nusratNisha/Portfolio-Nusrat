@@ -1,0 +1,31 @@
+{
+  "education": [
+    {
+      "degree": "B.Sc. in Software Engineering",
+      "institution": "Universiti Malaysia Pahang Al-Sultan Abdullah",
+      "year": "Oct 2025 | Pahang, Malaysia",
+      "highlights": ["GPA: 3.47/5"]
+    }
+    ,
+    {
+      "degree": "H.S.C. Science",
+      "institution": "Haji Lal-Mia City College",
+      "year": "Dec 2018 | Gopalganj, Bangladesh",
+      "highlights": ["GPA: 5.00/5"]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Best Final Year Project Nominee",
+      "organization": "UMPSA",
+      "year": "2024",
+      "description": "PharmaClick – Healthcare System for UMPSA Students"
+    },
+    {
+      "title": "Best Leadership Award",
+      "organization": "Haji Lal-Mia City College",
+      "year": "2018",
+      "description": "Recognized for exceptional leadership and community contribution"
+    }
+  ]
+}

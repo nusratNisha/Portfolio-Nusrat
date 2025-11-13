@@ -1,0 +1,57 @@
+[
+  {
+    "title": "PharmaClick",
+    "description": "Online healthcare system for UMPSA students - enabling prescription management and medical consultation",
+    "technologies": ["Laravel", "PHP", "MySQL", "Vue.js"],
+    "highlights": [
+      "Best Final Year Project Nominee (2025)",
+      "User-friendly healthcare platform",
+      "Prescription and appointment management",
+      "Integrated payment processing"
+    ],
+    "link": "https://github.com/nusratNisha/new_pharmaClick"
+  },
+  {
+    "title": "CRD Service (Bank Rakyat)",
+    "description": "Customer Relationship & Document (CRD) service for Bank Rakyat - enterprise banking portal",
+    "technologies": ["Java", "Spring", "PostgreSQL"],
+    "highlights": [
+      "Enterprise banking portal",
+      "AI-Voicebot"
+    ],
+    "link": "https://crdservice.bankrakyat.com.my/"
+  },
+  {
+    "title": "JKT Gateway (KPKT)",
+    "description": "JKT Gateway portal for KPKT — centralized housing & project gateway",
+    "technologies": ["Laravel", "PHP", "MySQL"],
+    "highlights": ["API integration", "Role-based access", "Large-scale data handling"],
+    "link": "https://jktgateway.kpkt.gov.my/"
+  },
+  {
+    "title": "EJKT (KPKT)",
+    "description": "EJKT electronic system for KPKT — case management and workflow",
+    "technologies": ["Laravel", "PHP", "PostgreSQL"],
+    "highlights": ["Workflow automation", "Secure login and session management"],
+    "link": "https://ejkt.kpkt.gov.my/login"
+  },
+  {
+    "title": "MBDK",
+    "description": "Municipal portal for MBDK — public-facing services and dashboards",
+    "technologies": ["Laravel", "Vue.js", "PostgreSQL"],
+    "highlights": ["Public services portal", "Interactive dashboards", "Multilingual support"],
+    "link": "https://www.mbdk.gov.my/ms"
+  },
+  {
+    "title": "RAG System (Aziatek)",
+    "description": "AI-powered Retrieval-Augmented Generation system for intelligent query processing",
+    "technologies": ["Python", "LangChain", "PostgreSQL", "REST APIs"],
+    "highlights": [
+      "Multi-source data integration",
+      "Smart query routing",
+      "Context-aware responses",
+      "Multi-turn conversation support"
+    ],
+    "link": "#"
+  }
+]
